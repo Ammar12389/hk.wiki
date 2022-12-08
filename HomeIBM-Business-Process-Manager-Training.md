@@ -6,7 +6,7 @@ As a very last factor, studying IBM BPM makes you an expert in the usage of Embe
 Why do you need to pick  Nisa For IBM Business Process Manager Training?
 Nisa Trainings is an excellent online training platform wherein we conduct one-on-one interactive stay periods with a 1:1 student-trainer ratio. You can advantage arms-on revel in through operating on close to actual-time initiatives below the guidance of our skilled college. We assist you even after the entirety of the direction and are glad to clarify your doubts each time. Our teaching fashion at Nisa Trainings is completely arms-on. You’ll have access to our desktop display and could be actively accomplishing hands-on labs for your computing device.
 Job Assistance
-If you're operating on [IBM BPM TRAINING](https://hkrtrainings.com/ibm-bpm-certification-training)  and facing any problem while working on it, then Nisa Trainings is actually a Call/Text/Email away to help you. We provide Online Job Support for specialists to assist them and solve their problems in actual time.
+If you're operating on [IBM BPM TRAINING] and facing any problem while working on it, then Nisa Trainings is actually a Call/Text/Email away to help you. We provide Online Job Support for specialists to assist them and solve their problems in actual time.
 The Process we observe for our Online Job Support Service:
 •	We get hold of your inquiry approximately Online Job Support.
 •	We will arrange a phone call with our consultant to understand your complete requirement and add the equipment you’re the usage of.
@@ -25,4 +25,3 @@ What I will analyze?
 •	Admin Process console
 •	Performance gear
 
-https://hkrtrainings.com/ibm-bpm-certification-training
